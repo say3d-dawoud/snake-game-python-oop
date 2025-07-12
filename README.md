@@ -1,20 +1,32 @@
-# Snake Game 🐍 (Python – OOP)
+# 🐍 Snake Game using Python and OOP
 
-This is a Snake game created using Python and Object-Oriented Programming (OOP).
+This is a simple snake game built using Python and Object-Oriented Programming (OOP).  
+I created this project to improve my coding skills and learn game logic by building something fun.
 
-## 🎮 Features:
-- Dynamic fruit color that changes each time
-- When the snake eats the fruit, the tail changes to the same color
-- Score tracking
-- Clear and organized code using classes and functions
+## 🎮 How to Play
+- Use arrow keys to move the snake.
+- Eat the food to grow longer.
+- If the snake hits the wall or itself, the game ends.
 
-## 🧠 Why I built it:
-This was one of my early projects during my self-learning journey before senior year. I used free online resources to learn Python and practice game development even with limited hardware, using Replit as my coding platform.
-
-## 📌 Tools:
+## 🛠 Technologies Used
 - Python
-- Replit IDE
-- Basic knowledge of OOP
+- Turtle module
+- OOP principles
 
-## 🙏 Final Note:
-I really enjoyed building this game, and I hope you’ll enjoy playing it just as much!
+## ✅ Features
+- Color-changing food
+- Snake tail gets colored based on food color
+- Scoreboard
+- Game over screen
+
+## 📚 What I Learned
+Through this project, I practiced:
+- Using OOP in Python
+- Handling user input
+- Managing game loops and logic
+
+## 🙌 Final Words
+I had fun making this game and I hope you enjoy playing it!
+
+---
+*Made with love by a student who’s passionate about programming.*
