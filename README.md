@@ -1,5 +1,7 @@
 # 🐍 Snake Game using Python and OOP
 
+This was written in secondary school and is kept as-is
+
 This is a simple snake game built using Python and Object-Oriented Programming (OOP).  
 I created this project to improve my coding skills and learn game logic by building something fun.
 
