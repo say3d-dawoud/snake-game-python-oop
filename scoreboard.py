@@ -8,7 +8,7 @@ class Scoreboard(Turtle):
     self.penup()
     self.goto(0, 350)
     self.hideturtle()
-    self.updateScore
+    self.updateScore()
     
   def updateScore(self):
     self.write(f"Score: {self.score}", align="center", font=("Arial",24,"normal"))
