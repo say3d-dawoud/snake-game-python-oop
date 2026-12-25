@@ -11,7 +11,7 @@ window.bgcolor("black")
 window.title("Snake Game")
 
 # Objects
-snake= Snake()s
+snake= Snake()
 food= Food()
 score= Scoreboard()
 
