@@ -16,8 +16,8 @@ class Food(Turtle):
   def appear(self):
     colors=("red","yellow","purple","cyan","orange","gold","darkgreen","green","darkred","blue")
     self.color(random.choice(colors))
-    Xpos= random.randint(-350,350)
-    Ypos= random.randint(-330,330)
+    Xpos= random.randint(-145,1295)
+    Ypos= random.randint(-595,125)
     self.goto(Xpos,Ypos)
 
 
