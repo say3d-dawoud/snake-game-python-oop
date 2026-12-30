@@ -20,7 +20,7 @@ while game_on:
   
   # The snake's movement
   snake.move()
-  time.sleep(0.1)
+  time.sleep(0.075)
   window.listen()
   window.onkey(snake.up,"w")
   window.onkey(snake.down,"s")
