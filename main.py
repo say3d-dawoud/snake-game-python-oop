@@ -36,7 +36,7 @@ while game_on:
     score.increaseScore()
 
   # Game over
-  if snake.head.xcor() > 370 or snake.head.xcor() < -370 or snake.head.ycor() > 370 or snake.head.ycor() < -370:
+  if snake.head.xcor() > 1300 or snake.head.xcor() < -185 or snake.head.ycor() > 140 or snake.head.ycor() < -630:
     game_on = False
     score.game_over()
 
